@@ -1,0 +1,4 @@
+date,machine,memory_gb,os,engine,model,task,items,score,passed,cold_s,total_s,per_item_s,out_tokens,tokens_per_s,notes
+2026-12-03,Apple M1 Max,64,Darwin 26.5.1,LM Studio (MLX),google/gemma-4-26b-a4b,emails,50,1.0,yes,0.7,29.4,0.59,150,5.1,"50/50 correct; pass at 80%; reasoning: none; Gemma 4 26B-A4B, 4B active, LM Studio default quantisation, context 12288"
+2026-12-03,Apple M1 Max,64,Darwin 26.5.1,LM Studio (MLX),google/gemma-4-26b-a4b,document,1,1.0,yes,0.7,16.8,16.82,220,13.1,"5/5 key facts kept (rent, due, late_fee, term_end, notice); 4376-word document; pass at 4; reasoning: none; Gemma 4 26B-A4B, 4B active, LM Studio default quantisation, context 12288"
+2026-12-03,Apple M1 Max,64,Darwin 26.5.1,LM Studio (MLX),google/gemma-4-26b-a4b,invoices,10,1.0,yes,0.7,19.3,1.93,414,21.4,"10/10 invoices exactly right (vendor, date, total); pass at 9; reasoning: none; Gemma 4 26B-A4B, 4B active, LM Studio default quantisation, context 12288"

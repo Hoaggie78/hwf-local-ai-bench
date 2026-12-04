@@ -1,0 +1,302 @@
+[
+ {
+  "id": "e01",
+  "subject": "Bulk order of mugs",
+  "body": "Could you make 40 mugs with our logo for a conference next month? What would that cost?",
+  "label": "P2"
+ },
+ {
+  "id": "e02",
+  "subject": "Farmers market vendor map",
+  "body": "Here's the vendor map for this Saturday's market. Your booth is number 14.",
+  "label": "P3"
+ },
+ {
+  "id": "e03",
+  "subject": "Supplier price change",
+  "body": "Starting next month our case price for organic flour goes from $38 to $41. Let us know if you'd like to lock in current pricing.",
+  "label": "P2"
+ },
+ {
+  "id": "e04",
+  "subject": "Reservation confirmed",
+  "body": "Your table for 6 on Saturday at 7pm is confirmed. See you then.",
+  "label": "P3"
+ },
+ {
+  "id": "e05",
+  "subject": "Guest locked out of room 4",
+  "body": "Our guest arrived and the door code doesn't work. They're standing outside in the rain.",
+  "label": "P1"
+ },
+ {
+  "id": "e06",
+  "subject": "Your domain is expiring (not your registrar)",
+  "body": "Renew your domain listing now to avoid losing your search position.",
+  "label": "P4"
+ },
+ {
+  "id": "e07",
+  "subject": "Health inspector here now",
+  "body": "The county inspector just walked in for an unannounced inspection. Where's the temperature log?",
+  "label": "P1"
+ },
+ {
+  "id": "e08",
+  "subject": "Question about wholesale",
+  "body": "We run a small grocery in Arcata and want to carry your jam. What are your wholesale terms?",
+  "label": "P2"
+ },
+ {
+  "id": "e09",
+  "subject": "Payroll processed",
+  "body": "Payroll for the period ending the 15th has been processed. Direct deposits will arrive Friday.",
+  "label": "P3"
+ },
+ {
+  "id": "e10",
+  "subject": "Thanks for the great dinner!",
+  "body": "Just wanted to say the dinner last night was wonderful. We'll be back!",
+  "label": "P3"
+ },
+ {
+  "id": "e11",
+  "subject": "Your website is losing customers",
+  "body": "We noticed issues with your website. Let our experts redesign it for only $99/month.",
+  "label": "P4"
+ },
+ {
+  "id": "e12",
+  "subject": "Boost your Google ranking today!!!",
+  "body": "We guarantee first page results in 7 days. Reply YES for a free audit.",
+  "label": "P4"
+ },
+ {
+  "id": "e13",
+  "subject": "Your monthly statement is ready",
+  "body": "Your merchant services statement for last month is now available online.",
+  "label": "P3"
+ },
+ {
+  "id": "e14",
+  "subject": "Bank: suspicious transfer on your account",
+  "body": "We noticed a $2,400 transfer you may not have made. Please confirm today by calling the number on your card.",
+  "label": "P1"
+ },
+ {
+  "id": "e15",
+  "subject": "Walk-in cooler not cooling",
+  "body": "Hi, the walk-in is reading 52F this morning and the compressor is clicking. Can someone come today? We have $3,000 of product in there.",
+  "label": "P1"
+ },
+ {
+  "id": "e16",
+  "subject": "Re: your invoice (unknown sender)",
+  "body": "Please see the attached invoice and pay promptly. Click the link to view.",
+  "label": "P4"
+ },
+ {
+  "id": "e17",
+  "subject": "Job application: line cook",
+  "body": "I saw your post for a line cook. I have three years of experience. When could I come in?",
+  "label": "P2"
+ },
+ {
+  "id": "e18",
+  "subject": "Quote request: catering for 60",
+  "body": "Could you send a quote for a lunch for 60 people on the 18th? Sandwiches and salads, delivered to our office in Eureka.",
+  "label": "P2"
+ },
+ {
+  "id": "e19",
+  "subject": "Reschedule our appointment",
+  "body": "Can we move Tuesday's consultation to Wednesday afternoon?",
+  "label": "P2"
+ },
+ {
+  "id": "e20",
+  "subject": "Get a business loan in 24 hours",
+  "body": "Pre-approved for up to $250,000. No credit check. Apply now.",
+  "label": "P4"
+ },
+ {
+  "id": "e21",
+  "subject": "Webinar: 10 secrets of top restaurants",
+  "body": "Join our free webinar to learn the secrets top owners won't tell you.",
+  "label": "P4"
+ },
+ {
+  "id": "e22",
+  "subject": "Menu for rehearsal dinner",
+  "body": "We're planning a rehearsal dinner for 30 in May. Could we see a sample menu and pricing?",
+  "label": "P2"
+ },
+ {
+  "id": "e23",
+  "subject": "Cheap printer ink",
+  "body": "Save 80% on printer ink. Free shipping on orders over $25.",
+  "label": "P4"
+ },
+ {
+  "id": "e24",
+  "subject": "Employee hurt on shift",
+  "body": "Marco cut his hand badly on the slicer. He's on his way to urgent care. What forms do we need?",
+  "label": "P1"
+ },
+ {
+  "id": "e25",
+  "subject": "Limited time: 70% off restaurant supplies",
+  "body": "Our biggest sale of the year ends tonight. Stock up now!",
+  "label": "P4"
+ },
+ {
+  "id": "e26",
+  "subject": "Invoice question",
+  "body": "On invoice 1043 the delivery fee looks doubled. Can you check before we pay?",
+  "label": "P2"
+ },
+ {
+  "id": "e27",
+  "subject": "Delivery completed",
+  "body": "Your produce delivery was signed for at 7:42am by Dana.",
+  "label": "P3"
+ },
+ {
+  "id": "e28",
+  "subject": "Payment failed: action required today",
+  "body": "Your card payment of $412.18 for merchant services failed. Update your payment method today to avoid interruption.",
+  "label": "P1"
+ },
+ {
+  "id": "e29",
+  "subject": "You've won a free cruise",
+  "body": "Congratulations! Click here to claim your free cruise for two.",
+  "label": "P4"
+ },
+ {
+  "id": "e30",
+  "subject": "Event sponsorship",
+  "body": "The Arcata farmers market is looking for sponsors for the summer season. Would you like to sponsor a week?",
+  "label": "P2"
+ },
+ {
+  "id": "e31",
+  "subject": "Bank deposit received",
+  "body": "A deposit of $1,203.55 was posted to your account today.",
+  "label": "P3"
+ },
+ {
+  "id": "e32",
+  "subject": "Can I swap shifts Thursday?",
+  "body": "Hi, could I swap my Thursday close with Jamie's Saturday open? We both agreed.",
+  "label": "P2"
+ },
+ {
+  "id": "e33",
+  "subject": "Exclusive offer for restaurant owners",
+  "body": "Switch your credit card processing and save up to 40%. Limited spots.",
+  "label": "P4"
+ },
+ {
+  "id": "e34",
+  "subject": "Order shipped",
+  "body": "Your order of 12 boxes of to-go containers has shipped and will arrive Tuesday.",
+  "label": "P3"
+ },
+ {
+  "id": "e35",
+  "subject": "Chamber of Commerce monthly newsletter",
+  "body": "This month: new members, the mixer schedule and a reminder about the holiday lights contest.",
+  "label": "P3"
+ },
+ {
+  "id": "e36",
+  "subject": "Customer allergic reaction",
+  "body": "A customer says they had a reaction to the soup at lunch. They're asking what was in it. Please call back ASAP.",
+  "label": "P1"
+ },
+ {
+  "id": "e37",
+  "subject": "Wrong order delivered for tonight's event",
+  "body": "We picked up the catering order for 40 people and it's the vegetarian menu, not ours. The event starts at 6. Please call me.",
+  "label": "P1"
+ },
+ {
+  "id": "e38",
+  "subject": "Booking for next weekend",
+  "body": "Do you have a room for two nights next Friday and Saturday? Two adults, one dog.",
+  "label": "P2"
+ },
+ {
+  "id": "e39",
+  "subject": "Software update completed",
+  "body": "Your POS system was updated overnight. No action is needed.",
+  "label": "P3"
+ },
+ {
+  "id": "e40",
+  "subject": "Buy 10,000 Instagram followers",
+  "body": "Grow your business instantly with real followers. Packages from $29.",
+  "label": "P4"
+ },
+ {
+  "id": "e41",
+  "subject": "Tax filing confirmation",
+  "body": "Your quarterly sales tax return was received. Confirmation number 88-2231.",
+  "label": "P3"
+ },
+ {
+  "id": "e42",
+  "subject": "Landlord: annual inspection",
+  "body": "I'd like to schedule the annual walkthrough sometime in the next two weeks. What days work?",
+  "label": "P2"
+ },
+ {
+  "id": "e43",
+  "subject": "POS down, can't take cards",
+  "body": "None of the card readers are connecting. We have a line of customers. Help!",
+  "label": "P1"
+ },
+ {
+  "id": "e44",
+  "subject": "Insurance policy documents",
+  "body": "Attached are your renewed policy documents for your records.",
+  "label": "P3"
+ },
+ {
+  "id": "e45",
+  "subject": "FINAL NOTICE: utility disconnection",
+  "body": "This is a final notice. Your account is 45 days past due and service will be disconnected on Friday unless paid.",
+  "label": "P1"
+ },
+ {
+  "id": "e46",
+  "subject": "Water coming through the ceiling",
+  "body": "There's water dripping from the ceiling above the register. It's getting worse. What should we do?",
+  "label": "P1"
+ },
+ {
+  "id": "e47",
+  "subject": "Increase sales with our AI chatbot",
+  "body": "Our chatbot answers customers 24/7. Book a demo this week and get a month free.",
+  "label": "P4"
+ },
+ {
+  "id": "e48",
+  "subject": "Your receipt from Restaurant Depot",
+  "body": "Thanks for your purchase. Receipt total: $286.40. No action needed.",
+  "label": "P3"
+ },
+ {
+  "id": "e49",
+  "subject": "Freezer alarm going off",
+  "body": "The freezer alarm has been going off since 5am and the display says 20F. Should we move everything?",
+  "label": "P1"
+ },
+ {
+  "id": "e50",
+  "subject": "Gift cards for staff party",
+  "body": "We'd like to buy 25 gift cards at $20 each for our staff party in two weeks. Is a discount possible?",
+  "label": "P2"
+ }
+]

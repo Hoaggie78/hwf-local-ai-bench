@@ -1,0 +1,92 @@
+[
+ {
+  "id": "inv01",
+  "text": "Humboldt Produce Co.\n123 Example Rd, Humboldt County, CA\nINVOICE #4401\nInvoice date: 11/3/2026\nBill to: Northtown Coffee (made up)\nTerms: Net 15\n\nDescription                Amount\nDelivery and service       18.00\nSupplies as ordered        see total\n\nAMOUNT DUE: $1,284.50\nThank you for your business.",
+  "answer": {
+   "vendor": "Humboldt Produce Co.",
+   "date": "2026-11-03",
+   "total": "1284.50"
+  }
+ },
+ {
+  "id": "inv02",
+  "text": "Coastal Paper Supply\n123 Example Rd, Humboldt County, CA\nINVOICE #4402\nInvoice date: 11/5/2026\nBill to: Northtown Coffee (made up)\nTerms: Net 15\n\nDescription                Amount\nDelivery and service       18.00\nSupplies as ordered        see total\n\nAMOUNT DUE: $312.00\nThank you for your business.",
+  "answer": {
+   "vendor": "Coastal Paper Supply",
+   "date": "2026-11-05",
+   "total": "312.00"
+  }
+ },
+ {
+  "id": "inv03",
+  "text": "Eel River Dairy\n123 Example Rd, Humboldt County, CA\nINVOICE #4403\nInvoice date: 11/7/2026\nBill to: Northtown Coffee (made up)\nTerms: Net 15\n\nDescription                Amount\nDelivery and service       18.00\nSupplies as ordered        see total\n\nAMOUNT DUE: $876.25\nThank you for your business.",
+  "answer": {
+   "vendor": "Eel River Dairy",
+   "date": "2026-11-07",
+   "total": "876.25"
+  }
+ },
+ {
+  "id": "inv04",
+  "text": "North Coast Linen Service\n123 Example Rd, Humboldt County, CA\nINVOICE #4404\nInvoice date: 11/10/2026\nBill to: Northtown Coffee (made up)\nTerms: Net 15\n\nDescription                Amount\nDelivery and service       18.00\nSupplies as ordered        see total\n\nAMOUNT DUE: $145.80\nThank you for your business.",
+  "answer": {
+   "vendor": "North Coast Linen Service",
+   "date": "2026-11-10",
+   "total": "145.80"
+  }
+ },
+ {
+  "id": "inv05",
+  "text": "Trinity Coffee Roasters\n123 Example Rd, Humboldt County, CA\nINVOICE #4405\nInvoice date: 11/12/2026\nBill to: Northtown Coffee (made up)\nTerms: Net 15\n\nDescription                Amount\nDelivery and service       18.00\nSupplies as ordered        see total\n\nAMOUNT DUE: $2,040.00\nThank you for your business.",
+  "answer": {
+   "vendor": "Trinity Coffee Roasters",
+   "date": "2026-11-12",
+   "total": "2040.00"
+  }
+ },
+ {
+  "id": "inv06",
+  "text": "Arcata Hardware\n123 Example Rd, Humboldt County, CA\nINVOICE #4406\nInvoice date: 11/14/2026\nBill to: Northtown Coffee (made up)\nTerms: Net 15\n\nDescription                Amount\nDelivery and service       18.00\nSupplies as ordered        see total\n\nAMOUNT DUE: $58.67\nThank you for your business.",
+  "answer": {
+   "vendor": "Arcata Hardware",
+   "date": "2026-11-14",
+   "total": "58.67"
+  }
+ },
+ {
+  "id": "inv07",
+  "text": "Redwood Waste Services\n123 Example Rd, Humboldt County, CA\nINVOICE #4407\nInvoice date: 11/15/2026\nBill to: Northtown Coffee (made up)\nTerms: Net 15\n\nDescription                Amount\nDelivery and service       18.00\nSupplies as ordered        see total\n\nAMOUNT DUE: $220.00\nThank you for your business.",
+  "answer": {
+   "vendor": "Redwood Waste Services",
+   "date": "2026-11-15",
+   "total": "220.00"
+  }
+ },
+ {
+  "id": "inv08",
+  "text": "Mad River Bakery Supply\n123 Example Rd, Humboldt County, CA\nINVOICE #4408\nInvoice date: 11/18/2026\nBill to: Northtown Coffee (made up)\nTerms: Net 15\n\nDescription                Amount\nDelivery and service       18.00\nSupplies as ordered        see total\n\nAMOUNT DUE: $967.40\nThank you for your business.",
+  "answer": {
+   "vendor": "Mad River Bakery Supply",
+   "date": "2026-11-18",
+   "total": "967.40"
+  }
+ },
+ {
+  "id": "inv09",
+  "text": "Samoa Seafood Wholesale\n123 Example Rd, Humboldt County, CA\nINVOICE #4409\nInvoice date: 11/20/2026\nBill to: Northtown Coffee (made up)\nTerms: Net 15\n\nDescription                Amount\nDelivery and service       18.00\nSupplies as ordered        see total\n\nAMOUNT DUE: $1,512.90\nThank you for your business.",
+  "answer": {
+   "vendor": "Samoa Seafood Wholesale",
+   "date": "2026-11-20",
+   "total": "1512.90"
+  }
+ },
+ {
+  "id": "inv10",
+  "text": "Fortuna Electric Repair\n123 Example Rd, Humboldt County, CA\nINVOICE #4410\nInvoice date: 11/24/2026\nBill to: Northtown Coffee (made up)\nTerms: Net 15\n\nDescription                Amount\nDelivery and service       18.00\nSupplies as ordered        see total\n\nAMOUNT DUE: $430.00\nThank you for your business.",
+  "answer": {
+   "vendor": "Fortuna Electric Repair",
+   "date": "2026-11-24",
+   "total": "430.00"
+  }
+ }
+]

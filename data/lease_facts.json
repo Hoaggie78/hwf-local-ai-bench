@@ -1,0 +1,46 @@
+[
+ [
+  "rent",
+  "monthly rent of $2,150",
+  [
+   "2,150",
+   "2150"
+  ]
+ ],
+ [
+  "due",
+  "rent due on the 5th of the month",
+  [
+   "5th",
+   "fifth"
+  ]
+ ],
+ [
+  "late_fee",
+  "late fee of $75 after 3 days",
+  [
+   "$75",
+   "75 dollars"
+  ]
+ ],
+ [
+  "term_end",
+  "lease ends August 31, 2027",
+  [
+   "August 31, 2027",
+   "2027-08-31",
+   "8/31/2027",
+   "Aug 31, 2027",
+   "August 31st, 2027"
+  ]
+ ],
+ [
+  "notice",
+  "60 days' written notice to not renew",
+  [
+   "60 days",
+   "sixty days",
+   "60-day"
+  ]
+ ]
+]
