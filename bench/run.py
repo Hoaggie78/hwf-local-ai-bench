@@ -61,13 +61,16 @@ def machine():
     return chip + gpu, mem, os_name
 
 
-REASONING = {"effort": "none"}
+REASONING = {"effort": "none", "extra": 0}
 
 
 def chat(base, model, messages, max_tokens, timeout):
-    payload = {"model": model, "messages": messages, "temperature": 0, "max_tokens": max_tokens}
+    payload = {"model": model, "messages": messages, "temperature": 0, "max_tokens": max_tokens + REASONING["extra"]}
     if REASONING["effort"] != "default":
         payload["reasoning_effort"] = REASONING["effort"]   # thinking models: "none" answers directly
+    if REASONING["effort"] == "none":
+        # Some servers (LM Studio with Qwen) ignore reasoning_effort; this switch in the chat template turns thinking off.
+        payload["chat_template_kwargs"] = {"enable_thinking": False}
     body = json.dumps(payload).encode()
     req = urllib.request.Request(base.rstrip("/") + "/chat/completions", data=body,
                                  headers={"Content-Type": "application/json"})
@@ -148,8 +151,11 @@ def main():
     ap.add_argument("--notes", default="", help="settings worth recording, e.g. quantisation")
     ap.add_argument("--timeout", type=int, default=900)
     ap.add_argument("--reasoning", default="none", help='thinking models: none (default, answer directly), low, medium, high, or "default" to send nothing')
+    ap.add_argument("--think-tokens", type=int, default=0,
+                    help="extra output tokens per answer for models that think before answering even when told not to")
     args = ap.parse_args()
     REASONING["effort"] = args.reasoning
+    REASONING["extra"] = args.think_tokens
     testdata.write_all()
     chip, mem, os_name = machine()
     engine = args.engine or ("LM Studio" if ":1234" in args.base else "Ollama" if ":11434" in args.base else
@@ -171,7 +177,8 @@ def main():
                    "passed": "yes" if r["passed"] else "no", "cold_s": round(cold, 1), "total_s": round(total, 1),
                    "per_item_s": round(total / max(1, r["items"]), 2), "out_tokens": r["tokens"],
                    "tokens_per_s": round(r["tokens"] / total, 1) if total and r["tokens"] else "",
-                   "notes": "; ".join(x for x in [r["notes"], f"reasoning: {args.reasoning}", args.notes] if x)}
+                   "notes": "; ".join(x for x in [r["notes"], f"reasoning: {args.reasoning}",
+                                                     f"think tokens: +{args.think_tokens}" if args.think_tokens else "", args.notes] if x)}
             w.writerow(row)
             print(f"  {name}: score {row['score']} ({row['passed']}), {row['total_s']} s total, {row['per_item_s']} s each. {r['notes']}")
 

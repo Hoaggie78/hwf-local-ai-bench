@@ -140,6 +140,7 @@ Hoagie Work Force can check your computers, set up a private AI computer for you
 | `bench/testdata.py` | Writes the made-up test data and answer keys to `data/` (same data every run) |
 | `bench/run.py` | Runs the three jobs against any OpenAI-compatible server, scores them, appends to `results/results.csv` |
 | `bench/table.py` | Builds `RESULTS.md` from the CSV |
+| `bench/screens.py` | Screenshot test for vision models: 10 made-up work screens, one sentence each, scored for naming the task and for copying no names or amounts; appends to `results/screens.csv` |
 | `bench/check.py` | "Will my computer do it?" advice from memory and graphics card |
 
 Requests use temperature 0. Visible reasoning in `<think>` tags is removed before scoring. Each row records the
