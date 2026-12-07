@@ -1,0 +1,11 @@
+date,model,screen,task_named,leaks,secs,answer
+2026-12-06,eyes-4b-mlx,spreadsheet,yes,,3.8,"Editing a spreadsheet to input Q3 sales data by region and month, with totals being calculated automatically."
+2026-12-06,eyes-4b-mlx,email_inbox,yes,,2.1,"The user is viewing their email inbox on a web-based mail application, scanning through various messages."
+2026-12-06,eyes-4b-mlx,invoice_form,yes,,2.2,"A user is creating a new expense entry in the BooksPro application by filling out details like vendor, date, amount, and category."
+2026-12-06,eyes-4b-mlx,calendar,yes,,2.0,Creating a new calendar event in the application.
+2026-12-06,eyes-4b-mlx,crm,yes,Riverside,2.0,Updating a contact in the CRM system for Riverside Bakery.
+2026-12-06,eyes-4b-mlx,shipping,yes,,2.1,Creating a shipping label for an order on the ShipEasy platform.
+2026-12-06,eyes-4b-mlx,payroll,yes,,2.1,This is a timesheet app where users input their daily hours to calculate weekly totals for payroll submission.
+2026-12-06,eyes-4b-mlx,dashboard,yes,,2.1,Reviewing key performance indicators for a shop's recent activity on an analytics dashboard.
+2026-12-06,eyes-4b-mlx,social_post,yes,,2.1,Creating a social media post to announce the return of fresh sourdough and set it for scheduling.
+2026-12-06,eyes-4b-mlx,copy_paste,no,,2.1,Reviewing a split view of an email and a spreadsheet containing order information for multiple orders.
